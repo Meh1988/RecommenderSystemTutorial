@@ -14,7 +14,6 @@ This project teaches the full recommendation pipeline step by step:
 - Model-based collaborative filtering (matrix factorization with Surprise SVD)
 - Evaluation (RMSE, MAE, Precision@K, Recall@K)
 - Hybrid recommendations (content + collaborative)
-- Optional advanced examples (PyTorch and implicit feedback)
 
 ## Notebook
 
@@ -35,7 +34,7 @@ Downloaded files are stored in a local [data](data) folder when you run the note
 
 ## Requirements
 
-Core packages:
+Required packages:
 
 - pandas
 - numpy
@@ -43,11 +42,6 @@ Core packages:
 - seaborn
 - scikit-learn
 - scikit-surprise
-
-Optional packages:
-
-- torch
-- implicit
 
 ## Quick Start
 
@@ -62,12 +56,6 @@ python -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 pip install "numpy<2" pandas matplotlib seaborn scikit-learn scikit-surprise
-```
-
-Optional advanced dependencies:
-
-```bash
-pip install torch implicit
 ```
 
 Then open [RecommenderSystems_Tutorial.ipynb](RecommenderSystems_Tutorial.ipynb) in VS Code or JupyterLab and run all cells in order.
@@ -93,10 +81,6 @@ pip install --force-reinstall "numpy<2" scikit-surprise
 ```
 
 Restart the notebook kernel and rerun all cells.
-
-### Optional sections are skipped
-
-The advanced PyTorch and implicit-feedback cells are designed to skip gracefully if those libraries are not installed.
 
 ## Repository Structure
 
